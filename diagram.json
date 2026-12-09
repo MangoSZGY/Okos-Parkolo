@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "author": "G Szabo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -262.4,
+      "left": 236,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -118.6,
+      "left": 259.2,
+      "attrs": { "color": "blue", "label": "A1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledGreen1",
+      "top": -60,
+      "left": 360,
+      "attrs": { "color": "green", "label": "A1 G" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledRed1",
+      "top": 0,
+      "left": 360,
+      "attrs": { "color": "red", "label": "A1 R" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rGreen1",
+      "top": -40,
+      "left": 430,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRed1",
+      "top": 20,
+      "left": 430,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn2",
+      "top": 120,
+      "left": 260,
+      "attrs": { "color": "blue", "label": "A2" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledGreen2",
+      "top": 180,
+      "left": 360,
+      "attrs": { "color": "green", "label": "A2 G" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledRed2",
+      "top": 240,
+      "left": 360,
+      "attrs": { "color": "red", "label": "A2 R" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rGreen2",
+      "top": 200,
+      "left": 430,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rRed2",
+      "top": 260,
+      "left": 430,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledFull",
+      "top": 340,
+      "left": 360,
+      "attrs": { "color": "yellow", "label": "FULL" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rFull",
+      "top": 360,
+      "left": 430,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "lcd1:GND", "uno:GND.1", "black", [ "v0" ] ],
+    [ "lcd1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "lcd1:SDA", "uno:A4", "blue", [ "v0" ] ],
+    [ "lcd1:SCL", "uno:A5", "purple", [ "v0" ] ],
+    [ "btn1:1.l", "uno:2", "green", [ "v0" ] ],
+    [ "btn1:2.l", "uno:GND.1", "black", [ "v0" ] ],
+    [ "ledGreen1:A", "uno:3", "limegreen", [ "v0" ] ],
+    [ "ledGreen1:C", "rGreen1:1", "green", [ "v0" ] ],
+    [ "rGreen1:2", "uno:GND.1", "black", [ "v0" ] ],
+    [ "ledRed1:A", "uno:4", "red", [ "v0" ] ],
+    [ "ledRed1:C", "rRed1:1", "darkred", [ "v0" ] ],
+    [ "rRed1:2", "uno:GND.1", "black", [ "v0" ] ],
+    [ "btn2:1.l", "uno:5", "cyan", [ "v0" ] ],
+    [ "btn2:2.l", "uno:GND.2", "black", [ "v0" ] ],
+    [ "ledGreen2:A", "uno:6", "limegreen", [ "v0" ] ],
+    [ "ledGreen2:C", "rGreen2:1", "green", [ "v0" ] ],
+    [ "rGreen2:2", "uno:GND.2", "black", [ "v0" ] ],
+    [ "ledRed2:A", "uno:7", "red", [ "v0" ] ],
+    [ "ledRed2:C", "rRed2:1", "darkred", [ "v0" ] ],
+    [ "rRed2:2", "uno:GND.2", "black", [ "v0" ] ],
+    [ "ledFull:A", "uno:8", "gold", [ "v0" ] ],
+    [ "ledFull:C", "rFull:1", "orange", [ "v0" ] ],
+    [ "rFull:2", "uno:GND.3", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
