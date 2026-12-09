@@ -9,4 +9,4 @@ Két parkolóhely (**A1**, **A2**) állapotát kezelő, `millis()`-alapú pergé
 - **16x2 I2C LCD:** `SDA -> A4`, `SCL -> A5`, `VCC -> 5V`, `GND -> GND` (`LiquidCrystal I2C` könyvtár)
 
 ## Wokwi szimuláció
-- Projekt link: (https://wokwi.com/projects/482851403200189441)
+- Projekt link: (https://wokwi.com/projects/482851403200189441)  /2026.12.09./
